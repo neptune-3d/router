@@ -1,18 +1,18 @@
 {
-  "name": "tsdown-starter",
-  "version": "0.0.0",
-  "description": "A starter for creating a TypeScript package.",
+  "name": "@neptune3d/router",
+  "version": "0.0.1",
+  "description": "Simple browser routing utilities with reactivity.",
   "type": "module",
   "license": "MIT",
-  "homepage": "https://github.com/author/library#readme",
+  "homepage": "https://github.com/neptune-3d/router#readme",
   "bugs": {
-    "url": "https://github.com/author/library/issues"
+    "url": "https://github.com/neptune-3d/router/issues"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/author/library.git"
+    "url": "git+https://github.com/neptune-3d/router.git"
   },
-  "author": "Author Name <author.name@mail.com>",
+  "author": "Dusan Jovanov <jovanovdusan1@gmail.com>",
   "files": [
     "dist"
   ],
